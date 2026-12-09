@@ -3326,5 +3326,13 @@
     "address": "345 The Terrace, Te Aro, Wellington, New Zealand",
     "rating": "2",
     "link": "/posts/2026-11-24-forage-kitchen--bar/"
+  },
+  {
+    "lat": -41.2766452,
+    "lon": 174.7784231,
+    "title": "Home Cafe",
+    "address": "70 Molesworth Street, Thorndon, Wellington 6011, New Zealand",
+    "rating": "2",
+    "link": "/posts/2026-12-09-home-cafe/"
   }
 ]

@@ -3787,5 +3787,14 @@
     "lon": "174.7697464",
     "title": "Forage Kitchen + Bar",
     "rating": 2
+  },
+  {
+    "file": "2026-12-09-home-cafe.md",
+    "address": "70 Molesworth Street, Thorndon, Wellington 6011",
+    "country": "New Zealand",
+    "lat": "-41.2766452",
+    "lon": "174.7784231",
+    "title": "Home Cafe",
+    "rating": 2
   }
 ]
