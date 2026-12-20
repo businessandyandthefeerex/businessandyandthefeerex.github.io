@@ -3796,5 +3796,14 @@
     "lon": "174.7784231",
     "title": "Home Cafe",
     "rating": 2
+  },
+  {
+    "file": "2026-12-20-maranui-cafe.md",
+    "address": "Lvl1/7A Lyall Parade, Lyall Bay, Wellington 6022",
+    "country": "New Zealand",
+    "lat": "-41.3281644",
+    "lon": "174.7983981",
+    "title": "Maranui Cafe",
+    "rating": 3
   }
 ]
